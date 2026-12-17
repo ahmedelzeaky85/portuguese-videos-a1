@@ -1,0 +1,280 @@
+{
+ "level": "a1",
+ "day": 6,
+ "count": 34,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "pt-a1-day06-s01",
+   "pt": "Oi!",
+   "ar": "مرحباً!",
+   "bytes": 9408
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "pt-a1-day06-s02",
+   "pt": "Oi! Como você se chama?",
+   "ar": "مرحباً! ما اسمك؟",
+   "bytes": 17664
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "pt-a1-day06-s03",
+   "pt": "Eu me chamo Sara. E você?",
+   "ar": "اسمي سارة. وأنت؟",
+   "bytes": 20544
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "pt-a1-day06-s04",
+   "pt": "Eu me chamo Omar. Muito prazer.",
+   "ar": "اسمي عمر. تشرفت بمعرفتك.",
+   "bytes": 21504
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "pt-a1-day06-s05",
+   "pt": "Igualmente. Como você está?",
+   "ar": "وأنا أيضاً. كيف حالك؟",
+   "bytes": 18432
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "pt-a1-day06-s06",
+   "pt": "Estou bem, obrigado. Quantos anos você tem?",
+   "ar": "أنا بخير، شكراً. كم عمرك؟",
+   "bytes": 26304
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "pt-a1-day06-s07",
+   "pt": "Eu tenho vinte anos. E você?",
+   "ar": "عمري عشرون سنة. وأنت؟",
+   "bytes": 21312
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "pt-a1-day06-s08",
+   "pt": "Eu tenho vinte e cinco anos.",
+   "ar": "عمري خمسة وعشرون سنة.",
+   "bytes": 17664
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "pt-a1-day06-s09",
+   "pt": "De onde você é?",
+   "ar": "من أين أنت؟",
+   "bytes": 12288
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "pt-a1-day06-s10",
+   "pt": "Eu sou do Cairo. Eu sou egípcio.",
+   "ar": "أنا من القاهرة. أنا مصري.",
+   "bytes": 22464
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "pt-a1-day06-s11",
+   "pt": "Eu sou de Paris.",
+   "ar": "أنا من باريس.",
+   "bytes": 14592
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "pt-a1-day06-s12",
+   "pt": "Você tem irmãos?",
+   "ar": "هل لديك إخوة؟",
+   "bytes": 13248
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "pt-a1-day06-s13",
+   "pt": "Eu não tenho irmãos, mas tenho uma irmã.",
+   "ar": "ليس لديّ إخوة، لكن لديّ أخت.",
+   "bytes": 29568
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "pt-a1-day06-s14",
+   "pt": "Estou com fome. Eu queria um café.",
+   "ar": "أنا جائع. أريد قهوة.",
+   "bytes": 20928
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "pt-a1-day06-s15",
+   "pt": "Para mim, um chá, por favor.",
+   "ar": "بالنسبة لي، شاي من فضلك.",
+   "bytes": 20544
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "pt-a1-day06-s16",
+   "pt": "Muito obrigado, Sara.",
+   "ar": "شكراً جزيلاً يا سارة.",
+   "bytes": 14784
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "pt-a1-day06-s17",
+   "pt": "De nada, Omar.",
+   "ar": "على الرحب والسعة يا عمر.",
+   "bytes": 16128
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "pt-a1-day06-s18",
+   "pt": "Me diga, você é estudante?",
+   "ar": "قل لي، هل أنت طالبة؟",
+   "bytes": 19392
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "pt-a1-day06-s19",
+   "pt": "Sim, eu sou estudante. E você, é professor?",
+   "ar": "نعم، أنا طالبة. وأنت، هل أنت مدرّس؟",
+   "bytes": 32832
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "pt-a1-day06-s20",
+   "pt": "Não, eu não sou professor.",
+   "ar": "لا، أنا لست مدرّساً.",
+   "bytes": 19008
+  },
+  {
+   "line": 21,
+   "file": "day06-line021.mp3",
+   "sentence_id": "pt-a1-day06-s21",
+   "pt": "Você tem número de telefone?",
+   "ar": "هل لديك رقم هاتف؟",
+   "bytes": 18048
+  },
+  {
+   "line": 22,
+   "file": "day06-line022.mp3",
+   "sentence_id": "pt-a1-day06-s22",
+   "pt": "Tenho. É zero seis, doze, quinze, oito, nove.",
+   "ar": "نعم. إنه صفر ستة، اثنا عشر، خمسة عشر، ثمانية، تسعة.",
+   "bytes": 42432
+  },
+  {
+   "line": 23,
+   "file": "day06-line023.mp3",
+   "sentence_id": "pt-a1-day06-s23",
+   "pt": "Obrigada. Você está com fome?",
+   "ar": "شكراً. هل أنت جائع؟",
+   "bytes": 20544
+  },
+  {
+   "line": 24,
+   "file": "day06-line024.mp3",
+   "sentence_id": "pt-a1-day06-s24",
+   "pt": "Sim, estou com muita fome. Também estou com sede.",
+   "ar": "نعم، أنا جائع جداً. وأنا عطشان أيضاً.",
+   "bytes": 37248
+  },
+  {
+   "line": 25,
+   "file": "day06-line025.mp3",
+   "sentence_id": "pt-a1-day06-s25",
+   "pt": "Eu queria pão e água.",
+   "ar": "أريد خبزاً وماءً.",
+   "bytes": 17088
+  },
+  {
+   "line": 26,
+   "file": "day06-line026.mp3",
+   "sentence_id": "pt-a1-day06-s26",
+   "pt": "Eu como arroz com frango.",
+   "ar": "آكل الأرز مع الدجاج.",
+   "bytes": 18432
+  },
+  {
+   "line": 27,
+   "file": "day06-line027.mp3",
+   "sentence_id": "pt-a1-day06-s27",
+   "pt": "Está delicioso?",
+   "ar": "هل هو لذيذ؟",
+   "bytes": 16512
+  },
+  {
+   "line": 28,
+   "file": "day06-line028.mp3",
+   "sentence_id": "pt-a1-day06-s28",
+   "pt": "Sim, está delicioso. E você, tem carro?",
+   "ar": "نعم، إنه لذيذ. وأنت، هل لديك سيارة؟",
+   "bytes": 36672
+  },
+  {
+   "line": 29,
+   "file": "day06-line029.mp3",
+   "sentence_id": "pt-a1-day06-s29",
+   "pt": "Sim, eu tenho um carro. Ele é pequeno.",
+   "ar": "نعم، لديّ سيارة. إنها صغيرة.",
+   "bytes": 27072
+  },
+  {
+   "line": 30,
+   "file": "day06-line030.mp3",
+   "sentence_id": "pt-a1-day06-s30",
+   "pt": "Nós somos amigos agora!",
+   "ar": "نحن أصدقاء الآن!",
+   "bytes": 21312
+  },
+  {
+   "line": 31,
+   "file": "day06-line031.mp3",
+   "sentence_id": "pt-a1-day06-s31",
+   "pt": "Sim, nós somos amigos. Bom apetite!",
+   "ar": "نعم، نحن أصدقاء. بالهناء والشفاء!",
+   "bytes": 32448
+  },
+  {
+   "line": 32,
+   "file": "day06-line032.mp3",
+   "sentence_id": "pt-a1-day06-s32",
+   "pt": "Até logo. Até amanhã!",
+   "ar": "إلى اللقاء. إلى الغد!",
+   "bytes": 17088
+  },
+  {
+   "line": 33,
+   "file": "day06-line033.mp3",
+   "sentence_id": "pt-a1-day06-s33",
+   "pt": "Até logo!",
+   "ar": "إلى اللقاء!",
+   "bytes": 10752
+  },
+  {
+   "line": 34,
+   "file": "day06-line034.mp3",
+   "sentence_id": "pt-a1-day06-s34",
+   "pt": "Tchau!",
+   "ar": "وداعاً!",
+   "bytes": 8064
+  }
+ ]
+}

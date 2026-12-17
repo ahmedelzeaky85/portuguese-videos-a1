@@ -1,0 +1,280 @@
+{
+ "level": "a1",
+ "day": 18,
+ "count": 34,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "pt-a1-day18-s01",
+   "pt": "Omar, você trabalha hoje?",
+   "ar": "عمر، هل تعمل اليوم؟",
+   "bytes": 19392
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "pt-a1-day18-s02",
+   "pt": "Sim, eu começo às oito.",
+   "ar": "نعم، أبدأ في الثامنة.",
+   "bytes": 17088
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "pt-a1-day18-s03",
+   "pt": "Você trabalha num banco?",
+   "ar": "هل تعمل في بنك؟",
+   "bytes": 17088
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "pt-a1-day18-s04",
+   "pt": "Sim, eu gosto do meu trabalho.",
+   "ar": "نعم، أحب عملي.",
+   "bytes": 19392
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "pt-a1-day18-s05",
+   "pt": "Você vai ao trabalho de ônibus?",
+   "ar": "هل تذهب إلى العمل بالحافلة؟",
+   "bytes": 21888
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "pt-a1-day18-s06",
+   "pt": "Sim. Eu acordo às sete.",
+   "ar": "نعم. أستيقظ في السابعة.",
+   "bytes": 22464
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "pt-a1-day18-s07",
+   "pt": "Eu tomo café da manhã com a minha família.",
+   "ar": "أتناول الفطور مع عائلتي.",
+   "bytes": 28032
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "pt-a1-day18-s08",
+   "pt": "Você fala português com a sua mãe?",
+   "ar": "هل تتحدث البرتغالية مع أمك؟",
+   "bytes": 19968
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "pt-a1-day18-s09",
+   "pt": "Sim, nós falamos português juntos.",
+   "ar": "نعم، نتحدث البرتغالية معاً.",
+   "bytes": 29184
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "pt-a1-day18-s10",
+   "pt": "Onde você mora?",
+   "ar": "أين تسكن؟",
+   "bytes": 12672
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "pt-a1-day18-s11",
+   "pt": "Eu moro em Paris. E você?",
+   "ar": "أسكن في باريس. وأنت؟",
+   "bytes": 19392
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "pt-a1-day18-s12",
+   "pt": "Eu moro no Cairo.",
+   "ar": "أسكن في القاهرة.",
+   "bytes": 12864
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "pt-a1-day18-s13",
+   "pt": "O que é isto?",
+   "ar": "ما هذا؟",
+   "bytes": 11904
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "pt-a1-day18-s14",
+   "pt": "É o meu passaporte. Eu viajo amanhã.",
+   "ar": "إنه جواز سفري. أسافر غداً.",
+   "bytes": 27072
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "pt-a1-day18-s15",
+   "pt": "O trem parte às nove.",
+   "ar": "القطار يتحرك في التاسعة.",
+   "bytes": 16128
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "pt-a1-day18-s16",
+   "pt": "Uma passagem para Paris, por favor.",
+   "ar": "تذكرة إلى باريس من فضلك.",
+   "bytes": 21504
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "pt-a1-day18-s17",
+   "pt": "Boa viagem, Omar!",
+   "ar": "رحلة سعيدة يا عمر!",
+   "bytes": 16512
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "pt-a1-day18-s18",
+   "pt": "Obrigado. Até logo!",
+   "ar": "شكراً. إلى اللقاء!",
+   "bytes": 15744
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "pt-a1-day18-s19",
+   "pt": "Você tem uma reunião hoje?",
+   "ar": "هل لديك اجتماع اليوم؟",
+   "bytes": 20928
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "pt-a1-day18-s20",
+   "pt": "Sim, às três. Meu escritório é perto daqui.",
+   "ar": "نعم، في الثالثة. مكتبي قريب من هنا.",
+   "bytes": 29568
+  },
+  {
+   "line": 21,
+   "file": "day18-line021.mp3",
+   "sentence_id": "pt-a1-day18-s21",
+   "pt": "Você termina a que horas?",
+   "ar": "في أي ساعة تنتهي؟",
+   "bytes": 15744
+  },
+  {
+   "line": 22,
+   "file": "day18-line022.mp3",
+   "sentence_id": "pt-a1-day18-s22",
+   "pt": "Eu termino às cinco. Depois volto para casa.",
+   "ar": "أنتهي في الخامسة. ثم أعود إلى المنزل.",
+   "bytes": 26304
+  },
+  {
+   "line": 23,
+   "file": "day18-line023.mp3",
+   "sentence_id": "pt-a1-day18-s23",
+   "pt": "Você janta com a sua família?",
+   "ar": "هل تتعشى مع عائلتك؟",
+   "bytes": 16704
+  },
+  {
+   "line": 24,
+   "file": "day18-line024.mp3",
+   "sentence_id": "pt-a1-day18-s24",
+   "pt": "Sim, nós jantamos juntos. Depois assisto televisão.",
+   "ar": "نعم، نتعشى معاً. ثم أشاهد التلفاز.",
+   "bytes": 24768
+  },
+  {
+   "line": 25,
+   "file": "day18-line025.mp3",
+   "sentence_id": "pt-a1-day18-s25",
+   "pt": "Você gosta de música?",
+   "ar": "هل تحب الموسيقى؟",
+   "bytes": 15168
+  },
+  {
+   "line": 26,
+   "file": "day18-line026.mp3",
+   "sentence_id": "pt-a1-day18-s26",
+   "pt": "Eu escuto música todos os dias.",
+   "ar": "أستمع إلى الموسيقى كل يوم.",
+   "bytes": 20544
+  },
+  {
+   "line": 27,
+   "file": "day18-line027.mp3",
+   "sentence_id": "pt-a1-day18-s27",
+   "pt": "Quem é na foto?",
+   "ar": "من في الصورة؟",
+   "bytes": 14784
+  },
+  {
+   "line": 28,
+   "file": "day18-line028.mp3",
+   "sentence_id": "pt-a1-day18-s28",
+   "pt": "É a minha irmã. Ela canta bem.",
+   "ar": "إنها أختي. تغني جيداً.",
+   "bytes": 20544
+  },
+  {
+   "line": 29,
+   "file": "day18-line029.mp3",
+   "sentence_id": "pt-a1-day18-s29",
+   "pt": "Por que você está feliz hoje?",
+   "ar": "لماذا أنت سعيد اليوم؟",
+   "bytes": 17088
+  },
+  {
+   "line": 30,
+   "file": "day18-line030.mp3",
+   "sentence_id": "pt-a1-day18-s30",
+   "pt": "Porque eu viajo amanhã.",
+   "ar": "لأنني أسافر غداً.",
+   "bytes": 14784
+  },
+  {
+   "line": 31,
+   "file": "day18-line031.mp3",
+   "sentence_id": "pt-a1-day18-s31",
+   "pt": "Você tem a sua mala?",
+   "ar": "هل لديك حقيبتك؟",
+   "bytes": 14208
+  },
+  {
+   "line": 32,
+   "file": "day18-line032.mp3",
+   "sentence_id": "pt-a1-day18-s32",
+   "pt": "Sim, aqui estão o meu passaporte e a minha passagem.",
+   "ar": "نعم، هذا جواز سفري وتذكرتي.",
+   "bytes": 25344
+  },
+  {
+   "line": 33,
+   "file": "day18-line033.mp3",
+   "sentence_id": "pt-a1-day18-s33",
+   "pt": "Boa noite.",
+   "ar": "تصبح على خير.",
+   "bytes": 10368
+  },
+  {
+   "line": 34,
+   "file": "day18-line034.mp3",
+   "sentence_id": "pt-a1-day18-s34",
+   "pt": "Boa noite, Sara.",
+   "ar": "تصبحين على خير يا سارة.",
+   "bytes": 13824
+  }
+ ]
+}

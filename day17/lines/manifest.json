@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 17,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "pt-a1-day17-s01",
+   "pt": "Uma passagem para Paris, por favor.",
+   "ar": "تذكرة إلى باريس، من فضلك",
+   "bytes": 17856
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "pt-a1-day17-s02",
+   "pt": "O trem parte às nove.",
+   "ar": "القطار يتحرك في التاسعة",
+   "bytes": 13824
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "pt-a1-day17-s03",
+   "pt": "Qual é a plataforma?",
+   "ar": "أي رصيف؟",
+   "bytes": 13248
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "pt-a1-day17-s04",
+   "pt": "Eu procuro o aeroporto.",
+   "ar": "أبحث عن المطار",
+   "bytes": 13056
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "pt-a1-day17-s05",
+   "pt": "Onde está a minha mala?",
+   "ar": "أين حقيبتي؟",
+   "bytes": 13440
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "pt-a1-day17-s06",
+   "pt": "Aqui está o meu passaporte.",
+   "ar": "هذا جواز سفري",
+   "bytes": 14784
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "pt-a1-day17-s07",
+   "pt": "Eu reservei um quarto.",
+   "ar": "حجزت غرفة",
+   "bytes": 12864
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "pt-a1-day17-s08",
+   "pt": "Eu quero um táxi.",
+   "ar": "أريد سيارة أجرة",
+   "bytes": 9792
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "pt-a1-day17-s09",
+   "pt": "Quanto custa até o centro?",
+   "ar": "كم يكلف الوصول إلى المركز؟",
+   "bytes": 11136
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "pt-a1-day17-s10",
+   "pt": "Boa viagem!",
+   "ar": "رحلة سعيدة!",
+   "bytes": 8832
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "pt-a1-day21-s01",
+   "pt": "Eu procuro uma camisa.",
+   "ar": "أبحث عن قميص",
+   "bytes": 11904
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "pt-a1-day21-s02",
+   "pt": "Qual é o tamanho?",
+   "ar": "ما المقاس؟",
+   "bytes": 11136
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "pt-a1-day21-s03",
+   "pt": "Eu visto quarenta.",
+   "ar": "ألبس مقاس أربعين",
+   "bytes": 10368
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "pt-a1-day21-s04",
+   "pt": "Posso experimentar?",
+   "ar": "هل يمكنني تجربته؟",
+   "bytes": 9408
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "pt-a1-day21-s05",
+   "pt": "É muito grande.",
+   "ar": "إنه كبير جداً",
+   "bytes": 9792
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "pt-a1-day21-s06",
+   "pt": "É muito pequena.",
+   "ar": "إنها صغيرة جداً",
+   "bytes": 14592
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "pt-a1-day21-s07",
+   "pt": "Está em promoção.",
+   "ar": "إنه في التخفيضات",
+   "bytes": 9024
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "pt-a1-day21-s08",
+   "pt": "Eu levo os sapatos pretos.",
+   "ar": "آخذ الحذاء الأسود",
+   "bytes": 15168
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "pt-a1-day21-s09",
+   "pt": "Vocês aceitam cartão?",
+   "ar": "هل تقبلون البطاقة؟",
+   "bytes": 13440
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "pt-a1-day21-s10",
+   "pt": "Aqui está a sua sacola.",
+   "ar": "هذه حقيبتك",
+   "bytes": 11520
+  }
+ ]
+}

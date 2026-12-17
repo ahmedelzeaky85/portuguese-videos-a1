@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "pt-a1-day19-s01",
+   "pt": "Está bonito hoje.",
+   "ar": "الجو جميل اليوم",
+   "bytes": 12480
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "pt-a1-day19-s02",
+   "pt": "Está chovendo.",
+   "ar": "إنها تمطر",
+   "bytes": 12288
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "pt-a1-day19-s03",
+   "pt": "Faz calor no verão.",
+   "ar": "الجو حار في الصيف",
+   "bytes": 12096
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "pt-a1-day19-s04",
+   "pt": "Faz frio no inverno.",
+   "ar": "الجو بارد في الشتاء",
+   "bytes": 14976
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "pt-a1-day19-s05",
+   "pt": "Está ventando.",
+   "ar": "هناك رياح",
+   "bytes": 8064
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "pt-a1-day19-s06",
+   "pt": "Tem sol.",
+   "ar": "هناك شمس",
+   "bytes": 6528
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "pt-a1-day19-s07",
+   "pt": "Como está o tempo?",
+   "ar": "كيف الطقس؟",
+   "bytes": 11136
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "pt-a1-day19-s08",
+   "pt": "A primavera é a minha estação preferida.",
+   "ar": "الربيع فصلي المفضل",
+   "bytes": 22272
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "pt-a1-day19-s09",
+   "pt": "Leve um guarda-chuva.",
+   "ar": "خذ مظلة",
+   "bytes": 10176
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "pt-a1-day19-s10",
+   "pt": "A neve é linda.",
+   "ar": "الثلج جميل",
+   "bytes": 15552
+  }
+ ]
+}

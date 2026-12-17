@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "pt-a1-day29-s01",
+   "pt": "Oi, tudo bem?",
+   "ar": "مرحباً، كيف حالك؟",
+   "bytes": 14016
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "pt-a1-day29-s02",
+   "pt": "Eu tenho vinte anos.",
+   "ar": "عمري عشرون سنة",
+   "bytes": 13440
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "pt-a1-day29-s03",
+   "pt": "Eu sou do Cairo.",
+   "ar": "أنا من القاهرة",
+   "bytes": 9600
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "pt-a1-day29-s04",
+   "pt": "Um café, por favor.",
+   "ar": "قهوة، من فضلك",
+   "bytes": 10560
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "pt-a1-day29-s05",
+   "pt": "Que horas são?",
+   "ar": "كم الساعة؟",
+   "bytes": 9984
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "pt-a1-day29-s06",
+   "pt": "Onde fica a estação?",
+   "ar": "أين المحطة؟",
+   "bytes": 11328
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "pt-a1-day29-s07",
+   "pt": "Estou com dor de cabeça.",
+   "ar": "عندي صداع",
+   "bytes": 13824
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "pt-a1-day29-s08",
+   "pt": "Eu trabalho num banco.",
+   "ar": "أعمل في بنك",
+   "bytes": 11712
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "pt-a1-day29-s09",
+   "pt": "Está bonito hoje.",
+   "ar": "الجو جميل اليوم",
+   "bytes": 10368
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "pt-a1-day29-s10",
+   "pt": "Eu concordo.",
+   "ar": "أنا موافق",
+   "bytes": 8448
+  }
+ ]
+}

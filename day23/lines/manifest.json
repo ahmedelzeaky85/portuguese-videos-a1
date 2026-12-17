@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "pt-a1-day23-s01",
+   "pt": "Eu vou à escola.",
+   "ar": "أذهب إلى المدرسة",
+   "bytes": 11904
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "pt-a1-day23-s02",
+   "pt": "Aonde você vai?",
+   "ar": "إلى أين تذهب؟",
+   "bytes": 9984
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "pt-a1-day23-s03",
+   "pt": "Ele vai ao mercado.",
+   "ar": "يذهب إلى السوق",
+   "bytes": 13440
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "pt-a1-day23-s04",
+   "pt": "Nós vamos à praia.",
+   "ar": "نذهب إلى الشاطئ",
+   "bytes": 12096
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "pt-a1-day23-s05",
+   "pt": "Eu quero um café.",
+   "ar": "أريد قهوة",
+   "bytes": 9984
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "pt-a1-day23-s06",
+   "pt": "Você quer vir?",
+   "ar": "هل تريد المجيء؟",
+   "bytes": 5952
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "pt-a1-day23-s07",
+   "pt": "Ela quer dormir.",
+   "ar": "تريد أن تنام",
+   "bytes": 9984
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "pt-a1-day23-s08",
+   "pt": "Eles querem sair.",
+   "ar": "يريدون الخروج",
+   "bytes": 15744
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "pt-a1-day23-s09",
+   "pt": "Posso entrar?",
+   "ar": "هل يمكنني الدخول؟",
+   "bytes": 7104
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "pt-a1-day23-s10",
+   "pt": "Vamos!",
+   "ar": "هيا بنا!",
+   "bytes": 5568
+  }
+ ]
+}

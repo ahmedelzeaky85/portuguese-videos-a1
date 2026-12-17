@@ -1,0 +1,280 @@
+{
+ "level": "a1",
+ "day": 12,
+ "count": 34,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "pt-a1-day12-s01",
+   "pt": "Oi, Omar! Como você está?",
+   "ar": "مرحباً يا عمر! كيف حالك؟",
+   "bytes": 23424
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "pt-a1-day12-s02",
+   "pt": "Estou bem, obrigado. E você?",
+   "ar": "أنا بخير، شكراً. وأنت؟",
+   "bytes": 19584
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "pt-a1-day12-s03",
+   "pt": "Estou com dor de cabeça.",
+   "ar": "عندي صداع.",
+   "bytes": 19968
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "pt-a1-day12-s04",
+   "pt": "Você está cansada?",
+   "ar": "هل أنت متعبة؟",
+   "bytes": 14208
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "pt-a1-day12-s05",
+   "pt": "Sim, um pouco. Que horas são?",
+   "ar": "نعم، قليلاً. كم الساعة؟",
+   "bytes": 23424
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "pt-a1-day12-s06",
+   "pt": "São oito horas.",
+   "ar": "الساعة الثامنة.",
+   "bytes": 13824
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "pt-a1-day12-s07",
+   "pt": "Que dia é hoje?",
+   "ar": "ما اليوم؟",
+   "bytes": 13824
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "pt-a1-day12-s08",
+   "pt": "Hoje é sábado. Amanhã é domingo.",
+   "ar": "اليوم السبت. غداً الأحد.",
+   "bytes": 25728
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "pt-a1-day12-s09",
+   "pt": "Eu vou ao médico. Onde fica a farmácia?",
+   "ar": "سأذهب إلى الطبيب. أين الصيدلية؟",
+   "bytes": 27264
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "pt-a1-day12-s10",
+   "pt": "Siga em frente e depois à esquerda.",
+   "ar": "امشِ إلى الأمام ثم إلى اليسار.",
+   "bytes": 23808
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "pt-a1-day12-s11",
+   "pt": "É longe?",
+   "ar": "هل هو بعيد؟",
+   "bytes": 9792
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "pt-a1-day12-s12",
+   "pt": "Não, dez minutos a pé.",
+   "ar": "لا، عشر دقائق مشياً.",
+   "bytes": 17472
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "pt-a1-day12-s13",
+   "pt": "Obrigada pela ajuda.",
+   "ar": "شكراً على مساعدتك.",
+   "bytes": 14592
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "pt-a1-day12-s14",
+   "pt": "Minha família mora perto daqui. Esta é a minha mãe.",
+   "ar": "عائلتي تسكن قريباً من هنا. هذه أمي.",
+   "bytes": 28032
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "pt-a1-day12-s15",
+   "pt": "Muito prazer, senhora.",
+   "ar": "تشرفت بمعرفتك يا سيدتي.",
+   "bytes": 16512
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "pt-a1-day12-s16",
+   "pt": "No mercado, eu queria maçãs. Quanto custa?",
+   "ar": "في السوق، أريد تفاحاً. كم الثمن؟",
+   "bytes": 32064
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "pt-a1-day12-s17",
+   "pt": "Dois reais o quilo.",
+   "ar": "ريالان للكيلو.",
+   "bytes": 14784
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "pt-a1-day12-s18",
+   "pt": "Eu levo dois quilos.",
+   "ar": "سآخذ كيلوين.",
+   "bytes": 13248
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "pt-a1-day12-s19",
+   "pt": "A propósito, você tem primos?",
+   "ar": "بالمناسبة، هل لديك أبناء عم؟",
+   "bytes": 19968
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "pt-a1-day12-s20",
+   "pt": "Sim, tenho três primos. Meu tio mora no Cairo.",
+   "ar": "نعم، لديّ ثلاثة أبناء عم. عمي يسكن في القاهرة.",
+   "bytes": 31104
+  },
+  {
+   "line": 21,
+   "file": "day12-line021.mp3",
+   "sentence_id": "pt-a1-day12-s21",
+   "pt": "Minha tia é médica.",
+   "ar": "خالتي طبيبة.",
+   "bytes": 17664
+  },
+  {
+   "line": 22,
+   "file": "day12-line022.mp3",
+   "sentence_id": "pt-a1-day12-s22",
+   "pt": "Meu pai trabalha num banco.",
+   "ar": "أبي يعمل في بنك.",
+   "bytes": 17472
+  },
+  {
+   "line": 23,
+   "file": "day12-line023.mp3",
+   "sentence_id": "pt-a1-day12-s23",
+   "pt": "Minha cor preferida é o azul. E a sua?",
+   "ar": "لوني المفضل الأزرق. ولونك؟",
+   "bytes": 20928
+  },
+  {
+   "line": 24,
+   "file": "day12-line024.mp3",
+   "sentence_id": "pt-a1-day12-s24",
+   "pt": "Minha cor preferida é o verde.",
+   "ar": "لوني المفضل الأخضر.",
+   "bytes": 22272
+  },
+  {
+   "line": 25,
+   "file": "day12-line025.mp3",
+   "sentence_id": "pt-a1-day12-s25",
+   "pt": "A sua casa é verde?",
+   "ar": "هل بيتك أخضر؟",
+   "bytes": 15552
+  },
+  {
+   "line": 26,
+   "file": "day12-line026.mp3",
+   "sentence_id": "pt-a1-day12-s26",
+   "pt": "Não, ela é branca. Meu carro é preto.",
+   "ar": "لا، إنه أبيض. سيارتي سوداء.",
+   "bytes": 28224
+  },
+  {
+   "line": 27,
+   "file": "day12-line027.mp3",
+   "sentence_id": "pt-a1-day12-s27",
+   "pt": "Que horas são agora?",
+   "ar": "كم الساعة الآن؟",
+   "bytes": 16512
+  },
+  {
+   "line": 28,
+   "file": "day12-line028.mp3",
+   "sentence_id": "pt-a1-day12-s28",
+   "pt": "É meio-dia. Estou com fome.",
+   "ar": "إنه الظهر. أنا جائع.",
+   "bytes": 20928
+  },
+  {
+   "line": 29,
+   "file": "day12-line029.mp3",
+   "sentence_id": "pt-a1-day12-s29",
+   "pt": "Eu queria um café, por favor.",
+   "ar": "أريد قهوة من فضلك.",
+   "bytes": 18048
+  },
+  {
+   "line": 30,
+   "file": "day12-line030.mp3",
+   "sentence_id": "pt-a1-day12-s30",
+   "pt": "Um chá para mim. Quanto é?",
+   "ar": "شاي لي. كم الثمن؟",
+   "bytes": 19008
+  },
+  {
+   "line": 31,
+   "file": "day12-line031.mp3",
+   "sentence_id": "pt-a1-day12-s31",
+   "pt": "Quatro reais.",
+   "ar": "أربعة ريالات.",
+   "bytes": 12288
+  },
+  {
+   "line": 32,
+   "file": "day12-line032.mp3",
+   "sentence_id": "pt-a1-day12-s32",
+   "pt": "Aqui está o dinheiro. Muito obrigado.",
+   "ar": "هذا هو المال. شكراً جزيلاً.",
+   "bytes": 23232
+  },
+  {
+   "line": 33,
+   "file": "day12-line033.mp3",
+   "sentence_id": "pt-a1-day12-s33",
+   "pt": "Bom dia, Omar!",
+   "ar": "نهارك سعيد يا عمر!",
+   "bytes": 13248
+  },
+  {
+   "line": 34,
+   "file": "day12-line034.mp3",
+   "sentence_id": "pt-a1-day12-s34",
+   "pt": "Até logo, Sara.",
+   "ar": "إلى اللقاء يا سارة.",
+   "bytes": 11328
+  }
+ ]
+}

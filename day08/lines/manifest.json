@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "pt-a1-day08-s01",
+   "pt": "vermelho",
+   "ar": "أحمر",
+   "bytes": 7104
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "pt-a1-day08-s02",
+   "pt": "azul",
+   "ar": "أزرق",
+   "bytes": 6144
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "pt-a1-day08-s03",
+   "pt": "verde",
+   "ar": "أخضر",
+   "bytes": 5184
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "pt-a1-day08-s04",
+   "pt": "amarelo",
+   "ar": "أصفر",
+   "bytes": 6912
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "pt-a1-day08-s05",
+   "pt": "preto",
+   "ar": "أسود",
+   "bytes": 4032
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "pt-a1-day08-s06",
+   "pt": "branco",
+   "ar": "أبيض",
+   "bytes": 8064
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "pt-a1-day08-s07",
+   "pt": "O carro é vermelho.",
+   "ar": "السيارة حمراء",
+   "bytes": 11712
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "pt-a1-day08-s08",
+   "pt": "O céu é azul.",
+   "ar": "السماء زرقاء",
+   "bytes": 13248
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "pt-a1-day08-s09",
+   "pt": "Minha bolsa é preta.",
+   "ar": "حقيبتي سوداء",
+   "bytes": 14016
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "pt-a1-day08-s10",
+   "pt": "Eu gosto do verde.",
+   "ar": "أحب الأخضر",
+   "bytes": 9408
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "pt-a1-day13-s01",
+   "pt": "Eu trabalho num banco.",
+   "ar": "أعمل في بنك",
+   "bytes": 14400
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "pt-a1-day13-s02",
+   "pt": "Ele é engenheiro.",
+   "ar": "هو مهندس",
+   "bytes": 12672
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "pt-a1-day13-s03",
+   "pt": "Ela é enfermeira.",
+   "ar": "هي ممرضة",
+   "bytes": 13248
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "pt-a1-day13-s04",
+   "pt": "Qual é a sua profissão?",
+   "ar": "ما هي مهنتك؟",
+   "bytes": 10560
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "pt-a1-day13-s05",
+   "pt": "Eu sou professor.",
+   "ar": "أنا مدرّس",
+   "bytes": 12672
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "pt-a1-day13-s06",
+   "pt": "Eu começo às oito.",
+   "ar": "أبدأ في الثامنة",
+   "bytes": 11520
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "pt-a1-day13-s07",
+   "pt": "Eu termino às cinco.",
+   "ar": "أنتهي في الخامسة",
+   "bytes": 10944
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "pt-a1-day13-s08",
+   "pt": "Tenho uma reunião hoje.",
+   "ar": "لديّ اجتماع اليوم",
+   "bytes": 11328
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "pt-a1-day13-s09",
+   "pt": "Meu escritório é perto daqui.",
+   "ar": "مكتبي قريب من هنا",
+   "bytes": 15936
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "pt-a1-day13-s10",
+   "pt": "Eu gosto do meu trabalho.",
+   "ar": "أحب عملي",
+   "bytes": 15936
+  }
+ ]
+}

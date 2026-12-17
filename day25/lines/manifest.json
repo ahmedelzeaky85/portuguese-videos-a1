@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "pt-a1-day25-s01",
+   "pt": "Tenho um encontro às três.",
+   "ar": "لديّ موعد في الثالثة",
+   "bytes": 11904
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "pt-a1-day25-s02",
+   "pt": "Você está livre amanhã?",
+   "ar": "هل أنت متفرغ غداً؟",
+   "bytes": 12288
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "pt-a1-day25-s03",
+   "pt": "Onde a gente se encontra?",
+   "ar": "أين نتقابل؟",
+   "bytes": 11904
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "pt-a1-day25-s04",
+   "pt": "Na frente do café.",
+   "ar": "أمام المقهى",
+   "bytes": 13824
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "pt-a1-day25-s05",
+   "pt": "Estou atrasada.",
+   "ar": "أنا متأخرة",
+   "bytes": 8832
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "pt-a1-day25-s06",
+   "pt": "Desculpe, já estou chegando.",
+   "ar": "آسفة، أنا قادمة",
+   "bytes": 12096
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "pt-a1-day25-s07",
+   "pt": "Eu não posso ir.",
+   "ar": "لا أستطيع الحضور",
+   "bytes": 11136
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "pt-a1-day25-s08",
+   "pt": "Podemos deixar para segunda?",
+   "ar": "هل نؤجل إلى الاثنين؟",
+   "bytes": 18432
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "pt-a1-day25-s09",
+   "pt": "Sem problema.",
+   "ar": "لا مشكلة",
+   "bytes": 7680
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "pt-a1-day25-s10",
+   "pt": "Até daqui a pouco.",
+   "ar": "أراك بعد قليل",
+   "bytes": 10944
+  }
+ ]
+}

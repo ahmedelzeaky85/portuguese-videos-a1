@@ -1,0 +1,280 @@
+{
+ "level": "a1",
+ "day": 24,
+ "count": 34,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "pt-a1-day24-s01",
+   "pt": "Sara, está bonito hoje.",
+   "ar": "سارة، الجو جميل اليوم.",
+   "bytes": 23232
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "pt-a1-day24-s02",
+   "pt": "Sim, tem sol.",
+   "ar": "نعم، هناك شمس.",
+   "bytes": 16704
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "pt-a1-day24-s03",
+   "pt": "Você quer vir à praia?",
+   "ar": "هل تريدين الذهاب إلى الشاطئ؟",
+   "bytes": 13248
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "pt-a1-day24-s04",
+   "pt": "Sim, vou pegar a minha bolsa.",
+   "ar": "نعم، سآخذ حقيبتي.",
+   "bytes": 16704
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "pt-a1-day24-s05",
+   "pt": "Você gosta de nadar?",
+   "ar": "هل تحبين السباحة؟",
+   "bytes": 15744
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "pt-a1-day24-s06",
+   "pt": "Adoro nadar. E você?",
+   "ar": "أحب السباحة كثيراً. وأنت؟",
+   "bytes": 20352
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "pt-a1-day24-s07",
+   "pt": "Eu prefiro jogar futebol.",
+   "ar": "أفضّل لعب كرة القدم.",
+   "bytes": 16128
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "pt-a1-day24-s08",
+   "pt": "Faz calor no verão.",
+   "ar": "الجو حار في الصيف.",
+   "bytes": 17088
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "pt-a1-day24-s09",
+   "pt": "Eu procuro uma camisa. Qual é o tamanho?",
+   "ar": "أبحث عن قميص. ما المقاس؟",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "pt-a1-day24-s10",
+   "pt": "Posso experimentar?",
+   "ar": "هل يمكنني تجربته؟",
+   "bytes": 13824
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "pt-a1-day24-s11",
+   "pt": "É muito grande.",
+   "ar": "إنه كبير جداً.",
+   "bytes": 19008
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "pt-a1-day24-s12",
+   "pt": "Vocês aceitam cartão?",
+   "ar": "هل تقبلون البطاقة؟",
+   "bytes": 15744
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "pt-a1-day24-s13",
+   "pt": "Sim, aqui está a sua sacola.",
+   "ar": "نعم، هذه حقيبتك.",
+   "bytes": 22464
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "pt-a1-day24-s14",
+   "pt": "Na minha casa, a cozinha é grande.",
+   "ar": "في بيتي، المطبخ كبير.",
+   "bytes": 22464
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "pt-a1-day24-s15",
+   "pt": "Bem-vinda à sua casa!",
+   "ar": "أهلاً بك في بيتك!",
+   "bytes": 16512
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "pt-a1-day24-s16",
+   "pt": "Você quer um café?",
+   "ar": "هل تريد قهوة؟",
+   "bytes": 11904
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "pt-a1-day24-s17",
+   "pt": "Sim, com leite, por favor.",
+   "ar": "نعم، مع الحليب من فضلك.",
+   "bytes": 16512
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "pt-a1-day24-s18",
+   "pt": "Vamos!",
+   "ar": "هيا بنا!",
+   "bytes": 10944
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "pt-a1-day24-s19",
+   "pt": "O que você faz no fim de semana?",
+   "ar": "ماذا تفعلين في نهاية الأسبوع؟",
+   "bytes": 16704
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "pt-a1-day24-s20",
+   "pt": "Eu faço exercício de manhã. Eu jogo futebol.",
+   "ar": "أتمرن في الصباح. ألعب كرة القدم.",
+   "bytes": 28992
+  },
+  {
+   "line": 21,
+   "file": "day24-line021.mp3",
+   "sentence_id": "pt-a1-day24-s21",
+   "pt": "Eu gosto de ler e de ir ao cinema.",
+   "ar": "أحب القراءة والذهاب إلى السينما.",
+   "bytes": 21888
+  },
+  {
+   "line": 22,
+   "file": "day24-line022.mp3",
+   "sentence_id": "pt-a1-day24-s22",
+   "pt": "Tem um bom filme hoje à noite.",
+   "ar": "هناك فيلم جيد الليلة.",
+   "bytes": 19392
+  },
+  {
+   "line": 23,
+   "file": "day24-line023.mp3",
+   "sentence_id": "pt-a1-day24-s23",
+   "pt": "Vamos juntos?",
+   "ar": "هل نذهب معاً؟",
+   "bytes": 10368
+  },
+  {
+   "line": 24,
+   "file": "day24-line024.mp3",
+   "sentence_id": "pt-a1-day24-s24",
+   "pt": "Sim, tenho um encontro com você às oito.",
+   "ar": "نعم، لديّ موعد معك في الثامنة.",
+   "bytes": 25152
+  },
+  {
+   "line": 25,
+   "file": "day24-line025.mp3",
+   "sentence_id": "pt-a1-day24-s25",
+   "pt": "Onde a gente se encontra?",
+   "ar": "أين نتقابل؟",
+   "bytes": 14208
+  },
+  {
+   "line": 26,
+   "file": "day24-line026.mp3",
+   "sentence_id": "pt-a1-day24-s26",
+   "pt": "Na frente do cinema. Eu nunca estou atrasada.",
+   "ar": "أمام السينما. أنا لا أتأخر أبداً.",
+   "bytes": 31488
+  },
+  {
+   "line": 27,
+   "file": "day24-line027.mp3",
+   "sentence_id": "pt-a1-day24-s27",
+   "pt": "Tem três quartos na sua casa?",
+   "ar": "هل في بيتك ثلاث غرف؟",
+   "bytes": 15744
+  },
+  {
+   "line": 28,
+   "file": "day24-line028.mp3",
+   "sentence_id": "pt-a1-day24-s28",
+   "pt": "Sim, e uma varanda grande. A sala é clara.",
+   "ar": "نعم، وشرفة كبيرة. الصالة مضيئة.",
+   "bytes": 34944
+  },
+  {
+   "line": 29,
+   "file": "day24-line029.mp3",
+   "sentence_id": "pt-a1-day24-s29",
+   "pt": "Eu quero visitar a sua casa.",
+   "ar": "أريد زيارة بيتك.",
+   "bytes": 22272
+  },
+  {
+   "line": 30,
+   "file": "day24-line030.mp3",
+   "sentence_id": "pt-a1-day24-s30",
+   "pt": "Bem-vindo à minha casa quando quiser.",
+   "ar": "أهلاً بك في بيتي متى شئت.",
+   "bytes": 22272
+  },
+  {
+   "line": 31,
+   "file": "day24-line031.mp3",
+   "sentence_id": "pt-a1-day24-s31",
+   "pt": "Faz calor no verão, não é?",
+   "ar": "الجو حار في الصيف، أليس كذلك؟",
+   "bytes": 17664
+  },
+  {
+   "line": 32,
+   "file": "day24-line032.mp3",
+   "sentence_id": "pt-a1-day24-s32",
+   "pt": "Sim, mas a primavera é a minha estação preferida.",
+   "ar": "نعم، لكن الربيع فصلي المفضل.",
+   "bytes": 29184
+  },
+  {
+   "line": 33,
+   "file": "day24-line033.mp3",
+   "sentence_id": "pt-a1-day24-s33",
+   "pt": "Como está o tempo amanhã?",
+   "ar": "كيف الطقس غداً؟",
+   "bytes": 15552
+  },
+  {
+   "line": 34,
+   "file": "day24-line034.mp3",
+   "sentence_id": "pt-a1-day24-s34",
+   "pt": "Está chovendo. Leve um guarda-chuva.",
+   "ar": "إنها تمطر. خذ مظلة.",
+   "bytes": 22464
+  }
+ ]
+}

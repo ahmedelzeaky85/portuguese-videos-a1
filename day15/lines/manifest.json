@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "pt-a1-day15-s01",
+   "pt": "Eu falo português.",
+   "ar": "أتكلم البرتغالية",
+   "bytes": 10368
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "pt-a1-day15-s02",
+   "pt": "Você gosta de café?",
+   "ar": "هل تحب القهوة؟",
+   "bytes": 10560
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "pt-a1-day15-s03",
+   "pt": "Ele mora no Cairo.",
+   "ar": "هو يسكن في القاهرة",
+   "bytes": 11712
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "pt-a1-day15-s04",
+   "pt": "Nós comemos juntos.",
+   "ar": "نأكل معاً",
+   "bytes": 15744
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "pt-a1-day15-s05",
+   "pt": "Vocês trabalham aqui?",
+   "ar": "هل تعملون هنا؟",
+   "bytes": 11712
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "pt-a1-day15-s06",
+   "pt": "Eles assistem a um filme.",
+   "ar": "يشاهدون فيلماً",
+   "bytes": 18240
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "pt-a1-day15-s07",
+   "pt": "Eu escuto música.",
+   "ar": "أستمع إلى الموسيقى",
+   "bytes": 12864
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "pt-a1-day15-s08",
+   "pt": "Ela canta bem.",
+   "ar": "تغني جيداً",
+   "bytes": 9600
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "pt-a1-day15-s09",
+   "pt": "Nós procuramos um hotel.",
+   "ar": "نبحث عن فندق",
+   "bytes": 13440
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "pt-a1-day15-s10",
+   "pt": "Eu não gosto do frio.",
+   "ar": "لا أحب البرد",
+   "bytes": 10944
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "pt-a1-day16-s01",
+   "pt": "Quem é?",
+   "ar": "من هذا؟",
+   "bytes": 5376
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "pt-a1-day16-s02",
+   "pt": "O que é isto?",
+   "ar": "ما هذا؟",
+   "bytes": 9408
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "pt-a1-day16-s03",
+   "pt": "Onde você mora?",
+   "ar": "أين تسكن؟",
+   "bytes": 8832
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "pt-a1-day16-s04",
+   "pt": "Quando você chega?",
+   "ar": "متى تصل؟",
+   "bytes": 12480
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "pt-a1-day16-s05",
+   "pt": "Por que você está triste?",
+   "ar": "لماذا أنت حزين؟",
+   "bytes": 14016
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "pt-a1-day16-s06",
+   "pt": "Porque estou cansada.",
+   "ar": "لأنني متعبة",
+   "bytes": 19008
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "pt-a1-day16-s07",
+   "pt": "Como funciona?",
+   "ar": "كيف يعمل؟",
+   "bytes": 8640
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "pt-a1-day16-s08",
+   "pt": "Quantas pessoas?",
+   "ar": "كم شخصاً؟",
+   "bytes": 10752
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "pt-a1-day16-s09",
+   "pt": "Qual é o seu nome?",
+   "ar": "ما اسمك؟",
+   "bytes": 9216
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "pt-a1-day16-s10",
+   "pt": "Você pode me ajudar?",
+   "ar": "هل يمكنك مساعدتي؟",
+   "bytes": 14400
+  }
+ ]
+}
