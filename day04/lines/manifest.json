@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "pt-a1-day04-s01",
+   "pt": "Eu tenho um irmão.",
+   "ar": "لديّ أخ",
+   "bytes": 9984
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "pt-a1-day04-s02",
+   "pt": "Você tem irmã?",
+   "ar": "هل لديك أخت؟",
+   "bytes": 9024
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "pt-a1-day04-s03",
+   "pt": "Ele tem um carro.",
+   "ar": "لديه سيارة",
+   "bytes": 10560
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "pt-a1-day04-s04",
+   "pt": "Ela tem dois filhos.",
+   "ar": "لديها طفلان",
+   "bytes": 14016
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "pt-a1-day04-s05",
+   "pt": "Nós temos uma casa.",
+   "ar": "لدينا منزل",
+   "bytes": 12480
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "pt-a1-day04-s06",
+   "pt": "Vocês têm tempo?",
+   "ar": "هل لديكم وقت؟",
+   "bytes": 8064
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "pt-a1-day04-s07",
+   "pt": "Eles estão com fome.",
+   "ar": "هم جائعون",
+   "bytes": 11520
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "pt-a1-day04-s08",
+   "pt": "Estou com sede.",
+   "ar": "أشعر بالعطش",
+   "bytes": 12864
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "pt-a1-day04-s09",
+   "pt": "Estou com frio.",
+   "ar": "أشعر بالبرد",
+   "bytes": 10560
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "pt-a1-day04-s10",
+   "pt": "Estou com calor.",
+   "ar": "أشعر بالحرارة",
+   "bytes": 10368
+  }
+ ]
+}

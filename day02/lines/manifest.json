@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "pt-a1-day02-s01",
+   "pt": "zero",
+   "ar": "صفر",
+   "bytes": 6144
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "pt-a1-day02-s02",
+   "pt": "um",
+   "ar": "واحد",
+   "bytes": 9216
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "pt-a1-day02-s03",
+   "pt": "dois",
+   "ar": "اثنان",
+   "bytes": 6336
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "pt-a1-day02-s04",
+   "pt": "três",
+   "ar": "ثلاثة",
+   "bytes": 6336
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "pt-a1-day02-s05",
+   "pt": "quatro",
+   "ar": "أربعة",
+   "bytes": 5184
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "pt-a1-day02-s06",
+   "pt": "cinco",
+   "ar": "خمسة",
+   "bytes": 5568
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "pt-a1-day02-s07",
+   "pt": "seis",
+   "ar": "ستة",
+   "bytes": 6720
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "pt-a1-day02-s08",
+   "pt": "sete",
+   "ar": "سبعة",
+   "bytes": 6336
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "pt-a1-day02-s09",
+   "pt": "oito",
+   "ar": "ثمانية",
+   "bytes": 5760
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "pt-a1-day02-s10",
+   "pt": "nove",
+   "ar": "تسعة",
+   "bytes": 7296
+  }
+ ]
+}
