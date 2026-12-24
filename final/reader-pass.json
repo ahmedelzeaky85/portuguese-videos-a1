@@ -1,0 +1,27 @@
+{
+  "exam": "pt-a1-final",
+  "built": "2026-12-24, from the A1 media repo's own per-day manifests (dayNN/lines/manifest.json: line, sentence_id, pt, ar). A1 has no content JSON, no lesson objects and no quizzes on this machine, so the manifest is the only record of what shipped.",
+  "shape": "same keys, id scheme and gates as pt-a2/b1/b2/c1/c2-final: 150 items, five per day, ids pt-a1-final-dayNN-qNN, sourceItemId pt-a1-dayNN, sourceSentenceId the shipped sentence id",
+  "mix": {
+    "translate": 128,
+    "cloze": 22,
+    "why": "A1 ships many one-word and two-word lines (88 of its 514 sentences), and most of its longer lines leave the blank unpinned, so an honest cloze is not available five times a day. Clozes are only used where the sentence fixes the agreement: a determiner or a subject pronoun sits before the blank. 105/45 was not reachable without inventing ambiguous items."
+  },
+  "readerPass": "read item by item by eye, all 150",
+  "failsFoundAndFixedInBuilder": [
+    "5 cloze items whose whole prompt was the blank (a vocabulary line such as 'terça-feira'), which asks the learner to guess with nothing to read: a cloze now needs at least three words around the blank",
+    "7 cloze items where two choices honestly filled the blank because the agreement was unpinned ('Eu não estou ____' takes cansada and cansado; 'Eu sou ____' takes egípcia and egípcio): a blank is now only used behind a determiner or a subject pronoun",
+    "2 cloze items that blanked a proper noun and offered invented variants of it ('Meu nome é ____' with Saros/Saro/Saras; 'Meu tio mora no ____' with Cairas/Caira): proper nouns are no longer blanked",
+    "1 sentence shipped on two days ('Eu trabalho num banco.' on days 13 and 29) and was asked twice: a sentence now appears in the exam once"
+  ],
+  "gates": {
+    "validator": "PASS: 150 questions, 30 days, five per day, ids unique, index-correct 150/150, correctIndex {1: 50, 2: 50, 3: 50}, no distractor from the item's own day, every cloze answer restores a shipped sentence",
+    "readerPass": "150 read, 4 classes of failure found and fixed in the builder, 0 left",
+    "servedShape": "same keys and order as pt-b2-final, pt-c1-final and pt-c2-final"
+  },
+  "notes": [
+    "pt-a1-final-day26-q01: 'É o Omar.' is rendered 'أنا عمر' ('I am Omar') in the shipped lesson content. Kept as shipped so the exam matches the video.",
+    "the catalog's 30-item a1-final entry is left untouched; this file is the served 150-item exam the other levels carry.",
+    "cloze distractors are mechanical gender and number variants, the house style of the other levels; several are not real words, which makes those items easier than they should be."
+  ]
+}
